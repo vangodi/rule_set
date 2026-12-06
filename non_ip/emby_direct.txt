@@ -3,6 +3,8 @@ DOMAIN,a.emby.my
 
 # 非越直连
 # DOMAIN-SUFFIX,sfcj.org
+# 推流地址
+DOMAIN,media.emby.pro
 
 # 见手青
 DOMAIN,jsq.vban.xyz
