@@ -19,7 +19,7 @@ DOMAIN-SUFFIX,emby.bangumi.ca
 DOMAIN-SUFFIX,10520.xyz
 
 # 叶子
-DOMAIN-SUFFIX,lyezi.cc
+#DOMAIN-SUFFIX,lyezi.cc
 
 # 予初
 DOMAIN-SUFFIX,yusen6.ccwu.cc
