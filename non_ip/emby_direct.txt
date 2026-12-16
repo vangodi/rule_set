@@ -19,7 +19,7 @@ DOMAIN-SUFFIX,emby.bangumi.ca
 DOMAIN-SUFFIX,10520.xyz
 
 # 叶子
-DOMAIN-SUFFIX,yezi.my
+DOMAIN-SUFFIX,lyezi.cc
 
 # 予初
 DOMAIN-SUFFIX,yusen6.ccwu.cc
@@ -28,10 +28,13 @@ DOMAIN-SUFFIX,yusen.cyou
 DOMAIN-SUFFIX,yusen.cc.cd
 
 #msky
-DOMAIN-SUFFIX,betop.uk
+#DOMAIN-SUFFIX,betop.uk
 
 #佬友记 金主线路
 DOMAIN-SUFFIX,ysz.dpdns.org
 
 #🍉
 DOMAIN-SUFFIX,yuntv.de
+
+#猫窝
+DOMAIN-SUFFIX,stieff.uk
