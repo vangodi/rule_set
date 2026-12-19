@@ -62,3 +62,6 @@ DOMAIN-SUFFIX,7s.l.cd
 DOMAIN-SUFFIX,echoflix.de
 #猫窝
 DOMAIN-SUFFIX,stieff.uk
+# 予初
+DOMAIN-SUFFIX,yuchu.tv
+
