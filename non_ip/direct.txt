@@ -2,4 +2,4 @@ DOMAIN-SUFFIX,italent.cn
 #tonghuashun
 DOMAIN-SUFFIX,10jqka.com.cn
 DOMAIN-SUFFIX,juok3.top
-DOMAIN-SUFFIX,hangsub.pages.dev
+#DOMAIN-SUFFIX,hangsub.pages.dev
