@@ -21,13 +21,6 @@ DOMAIN-SUFFIX,10520.xyz
 # 叶子
 #DOMAIN-SUFFIX,lyezi.cc
 
-# 予初
-DOMAIN-SUFFIX,yusen6.ccwu.cc
-DOMAIN-SUFFIX,yusen.us.ci
-DOMAIN-SUFFIX,yusen.cyou
-DOMAIN-SUFFIX,yusen.cc.cd
-DOMAIN-SUFFIX,yuchu.tv
-
 #msky
 #DOMAIN-SUFFIX,betop.uk
 
