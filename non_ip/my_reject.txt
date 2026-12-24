@@ -3,6 +3,8 @@
 
 # 字节穿山甲 (Pangle) TNC 配置
 DOMAIN,tnc3-alisc1.zijieapi.com
+# 穿山甲 SDK 域名（含 CDN CNAME 形态，如 log-api.pangolin-sdk-toutiao.com.queniuyk.com）
+DOMAIN-KEYWORD,pangolin-sdk-toutiao
 # 阿里百川 / 阿里妈妈 用户链路
 DOMAIN-SUFFIX,userlink.alicdn.com
 DOMAIN-SUFFIX,baichuan-sdk.alicdn.com
